@@ -1,0 +1,11 @@
+[build-system]
+requires=["setuptools>=61"]
+build-backend="setuptools.build_meta"
+[project]
+name="voice-desk-agent-pro"
+version="1.0.0"
+description="Original voice-command desktop assistant toolkit with approval gates"
+requires-python=">=3.9"
+license={text="MIT"}
+[project.scripts]
+voice-desk-agent-pro="voice_desk_agent_pro.cli:main"
